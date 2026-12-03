@@ -1,0 +1,18 @@
+# Only the reviewed source, documentation, and preview assets belong in this repository.
+*
+!/.gitignore
+!/LICENSE
+!/THIRD_PARTY_NOTICES.txt
+!/README.md
+!/SECURITY.md
+!/Build.ps1
+!/Lite.cpp
+!/DesktopHost.h
+!/Frames.h
+!/LiquidGlass.h
+!/FeatherPanel.h
+!/Wallpaper.ico
+!/Wallpaper.rc
+!/app.manifest
+!/docs/
+!/docs/*.png

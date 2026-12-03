@@ -1,0 +1,28 @@
+Third-Party Notices
+===================
+
+Featherwallpaper is licensed under the MIT License (see LICENSE).
+
+When built as a statically linked Windows binary using llvm-mingw
+(https://github.com/mstorsjo/llvm-mingw), the resulting executable incorporates
+runtime support libraries from the following upstream open-source projects:
+
+1. LLVM Project (libc++, libc++abi, libunwind, compiler-rt)
+   - Project: https://llvm.org/
+   - License: Apache License v2.0 with LLVM Exceptions
+              (https://llvm.org/LICENSE.txt)
+
+2. MinGW-w64 (CRT runtime and winpthreads)
+   - Project: https://www.mingw-w64.org/
+   - License: Zope Public License (ZPL) 2.1 (MinGW-w64 runtime) and
+              MIT / BSD-style licenses (winpthreads and support headers;
+              see COPYING.MinGW-w64-runtime.txt in the llvm-mingw toolchain
+              distribution for full upstream license texts).
+
+External Dependencies (Not Bundled)
+-----------------------------------
+
+- FFmpeg (https://ffmpeg.org/) is NOT bundled with or statically linked into
+  Featherwallpaper. When importing an MP4 video, Featherwallpaper invokes an
+  externally installed local FFmpeg executable (such as Gyan.FFmpeg via WinGet)
+  under its own license.
